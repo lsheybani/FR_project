@@ -1,0 +1,1 @@
+These codes were used in the eLife publication "Fast-ripples are emergent properties of neuronal networks" by Laurent Sheybani, Yichen Qiu, Prince Kumar Singh, Umesh Vivekananda, Neil Burgess, Beate Diehl, Andrew McEvoy, Anna Miserocchi, James A. Bisby, Tawfeeq Shekh-Ahmad, Gabriele Lignani, Daniel Bush, Matthew C Walker (2026), doi: https://doi.org/10.7554/eLife.110803.4
